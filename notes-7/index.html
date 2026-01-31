@@ -1,0 +1,98 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bank Account</title>
+    <style>
+        body {
+            font-family: Arial;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            margin-top: 50px;
+        }
+
+        input,
+        button {
+            padding: 8px;
+            width: 200px;
+        }
+
+        #output {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Bank Account</h2>
+
+    <input type="number" id="amount" placeholder="Enter amount" />
+
+    <button onclick="deposit()">Deposit</button>
+    <button onclick="withdraw()">Withdraw</button>
+    <button onclick="checkBalance()">Balance</button>
+
+    <div id="output"></div>
+
+    <script>
+        const account = {
+            balance: 1000
+        }
+        const amountInput = document.getElementById("amount")
+        const output = document.getElementById("output")
+        function showMessage(message) {
+            output.innerText = message
+            setTimeout(() => {
+                output.innerText = ""
+            }, 3000)
+        }
+        function deposit() {
+            let amount = Number(amountInput.value)
+            if (amount < 500) {
+                setTimeout(() => {
+                    showMessage("Minimum deposit is 500")
+                }, 1000);
+            } else {
+                account.balance += amount
+                showMessage(`After deposit your balance is ${account.balance}`)
+            }
+            amountInput.value = ""
+        }
+
+        function withdraw() {
+            let amount = Number(amountInput.value)
+            if (amount > account.balance) {
+                showMessage("Insufficient balance")
+            } else {
+                account.balance -= amount
+                showMessage(`After withdraw your balance is ${account.balance}`)
+            }
+            amountInput.value = ""
+        }
+
+        function checkBalance() {
+            showMessage(`Your balance is ${account.balance}`)
+        }
+    </script>
+
+</body>
+
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script src="app.js"></script>
+</body>
+</html>

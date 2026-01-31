@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    min-height: 30vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(92, 125, 156);
+}
+
+* {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+#inputArea {
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 3px dashed rgb(0, 98, 255);
+    border-radius: 10px;
+    width: 28vw;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.347);
+}
+
+#inputArea h1 {
+    margin-bottom: 15px;
+    color: #003cff;
+}
+
+input {
+    width: 16vw;
+    height: 2.5vw;
+    border-radius: 7px;
+    outline: none;
+    border-bottom: 3px solid green;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    padding-left: 15px;
+    background-color: rgba(255, 255, 255, 0.432);
+    font-size: 1rem;
+    margin-bottom: 12px;
+    box-shadow: 0 0 5px rgba(0, 115, 255, 0.5);
+}
+
+input::placeholder {
+    font-size: 0.95rem;
+    color: white;
+}
+
+button {
+    width: 8vw;
+    height: 2.5vw;
+    border-radius: 7px;
+    outline: none;
+    border: none;
+    background-color: rgba(255, 0, 0, 0.85);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s;
+    margin-left: 3px;
+}
+
+#editbtn {
+    width: 41px;
+    height: 41px;
+    border-radius: 50px;
+    outline: none;
+    border: none;
+    background-color: rgba(255, 0, 0, 0.85);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s;
+    margin-left: 3px;
+    text-align: center;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background-color: #d60000;
+}
+
+ul {
+    min-width: 28vw;
+    margin-right: 60px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: rgb(0, 89, 255);
+}
+
+ul .liStyle {
+    list-style: upper-alpha;
+    margin-left: 24px;
+    background-color: white;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 500;
+}
+
+ul .liStyle button {
+    width: 41px;
+    height: 41px;
+    background-color: #b2a8a8;
+    border-radius: 20px;
+    color: white;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s;
+    margin-left: 20vw;
+}
+
+ul .liStyle button:hover {
+    transform: scale(1.05);
+    background-color: #9b8f8f;
+}
+
+ul .liStyle {
+    word-break: break-word;
+    gap: 10px;
+}
+
+#inputArea input,
+#inputArea button {
+    margin-top: 8px;
+}
+
+
+
+button:active {
+    transform: scale(0.95);
+}
+
+ul:empty::after {
+    content: "No todos yet";
+    color: #6b7280;
+    font-style: italic;
+    margin-left: 24px;
+}
+
+@media (max-width: 768px) {
+
+    #inputArea,
+    ul {
+        width: 90vw;
+    }
+
+    input {
+        width: 80%;
+        height: 40px;
+    }
+
+    button {
+        width: 50%;
+        height: 40px;
+        margin-top: 10px;
+    }
+
+    ul .liStyle button {
+        width: auto;
+        padding: 10px 12px;
+        height: auto;
+        margin-left: 486px;
+        text-align: center;
+    }
+}
