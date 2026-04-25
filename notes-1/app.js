@@ -10,8 +10,6 @@ score = 95;
 console.log(score); // Output: 95
 
 let x = 10;
-
-
 let age1 = 23; // Integer
 let price = 99.99; // Decimal (floating-point)
 // let temperature = --15; // Negative number
@@ -33,7 +31,7 @@ if (isStudents) {
 
 
 let scores;
-console.log(scores); // Output: undefined we get beacuse variable is dclared  but not assigned
+console.log(scores); // Output: undefined we get because variable is declared  but not assigned
 console.log(typeof score); // Output: "undefined"
 // console.log(randomVar);
 
@@ -42,12 +40,11 @@ let data = null
 let user = null
 user = { names: "Alice", id: 101 }
 
-// 6.biginnt
+// 6.bigint
 let bigNumber = 9007199254740991n; // Note the 'n' at the end
 let huge = 12345678901234567890n;
 
 // 7.symbol
-
 let id1 = Symbol("id")
 let id2 = Symbol("id")
 console.log(id1 === id2);

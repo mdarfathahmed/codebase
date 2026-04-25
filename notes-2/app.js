@@ -16,7 +16,7 @@ console.log(total_cost);
 
 // Valid alternatives
 let userName = "Alice"
-console.log(username);
+console.log(userName);
 let age123 = 25
 console.log();
 let totalCost = 100
@@ -24,7 +24,8 @@ let letVariable = 10
 let ifCondition = 20
 let functionName = 30
 console.log(totalCost, letVariable, ifCondition, functionName);
-// Case sensitivity
+// Case sensitivitylet letVariable: number
+
 let userAge = 25
 
 let userage = 30

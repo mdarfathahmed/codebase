@@ -25,15 +25,15 @@ function addTodo() {
 
     // delete functionality
     deleteTodo.addEventListener("click", () => {
-        // if (confirm("Are you sure?")) {
+        if (confirm("Are you sure?")) {
             todoList.removeChild(li)
-        // }
+        }
     })
 
-    // // todo completed?
-    // li.addEventListener("click", () => {
-    //     li.classList.toggle("completed")
-    // })
+    // todo completed?
+    li.addEventListener("click", () => {
+        li.classList.toggle("completed")
+    })
 
     // edit functionality
     //creating another button for the editing the todo lists
